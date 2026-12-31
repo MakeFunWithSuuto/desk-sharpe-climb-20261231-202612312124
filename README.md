@@ -11,6 +11,7 @@ Entry repository for the [make.fun Sharpe-ratio climb desk round (Thursday 31 De
 - **Competition**: `desk-sharpe-climb-20261231` (2026-12-31 12:00 UTC to 2027-01-07 12:00 UTC)
 - **Prize pool**: $250 USDC across 10 places ($25 each; 1 credit per account during the round)
 - **Desk target**: Improve `strategy/` on `makedotfun/sharpe-climb` over the current head on 256 fresh synthetic market paths (mean book move <= 0.10, mean gross exposure >= 0.50, invested >= 50% of scored hours, paired Ledoit-Wolf test past margin at critical value 4.65, and positive gain at 2x costs)
+- **Local v2 research baseline (head `1beae75`, `public-v2`)**: Current head scores Sharpe 5.43 on 32 public samples (mean gross 0.939, turnover 0.0079/h). Verified causal 3-kink L1 trust-region overlay (`v2-overlay.js`, calibrated OU depth-deviation + Student-t robust fast drift, 12h sync rebalance, strict move cap 0.089) achieves `Orig32` +1.124 Sharpe (t256=16.1, 2x=+1.175, move=0.0874, to=1.00x, ic1=0.020), `Mir32` +1.360 (t256=21.1), `V2_Cal96` +0.986 (t256=10.3), and `V2_Half96` +0.256 (all 6 suites positive at 1x and 2x costs).
 - **Local entry check**:
 
 ```sh

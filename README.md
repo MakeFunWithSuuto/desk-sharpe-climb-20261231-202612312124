@@ -1,4 +1,23 @@
-# The Sharpe-ratio climb desk: a round's entry
+# desk-sharpe-climb-20261231-202612312124
+
+[![make.fun · desk-sharpe-climb-20261231](https://make.fun/badge/desk-sharpe-climb-20261231.svg)](https://make.fun/bounty/desk-sharpe-climb-20261231?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261231)
+[![rank](https://make.fun/badge/desk-sharpe-climb-20261231/MakeFunWithSuuto/desk-sharpe-climb-20261231-202612312124/rank.svg)](https://make.fun/bounty/desk-sharpe-climb-20261231/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261231)
+[![reward](https://make.fun/badge/desk-sharpe-climb-20261231/MakeFunWithSuuto/desk-sharpe-climb-20261231-202612312124/reward.svg)](https://make.fun/bounty/desk-sharpe-climb-20261231?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261231)
+
+Entry repository for the [make.fun Sharpe-ratio climb desk round (Thursday 31 December 2026)](https://make.fun/bounty/desk-sharpe-climb-20261231?utm_source=github&utm_medium=readme&utm_campaign=desk-sharpe-climb-20261231) (`campaign: sharpe-climb`).
+
+## Round overview
+
+- **Competition**: `desk-sharpe-climb-20261231` (2026-12-31 12:00 UTC to 2027-01-07 12:00 UTC)
+- **Prize pool**: $250 USDC across 10 places ($25 each; 1 credit per account during the round)
+- **Desk target**: Improve `strategy/` on `makedotfun/sharpe-climb` over the current head on 256 fresh synthetic market paths (mean book move <= 0.10, mean gross exposure >= 0.50, invested >= 50% of scored hours, paired Ledoit-Wolf test past margin at critical value 4.65, and positive gain at 2x costs)
+- **Local entry check**:
+
+```sh
+node cli/makefun.mjs check --kit . --repo <path-to-this-repo>
+```
+
+## The Sharpe-ratio climb desk: a round's entry
 
 This is the whole entry for a round of the sharpe-climb campaign on make.fun: one file, `DESK.json`, naming the
 campaign the entry joins, beside this README and its `LICENSE`. The entry carries no work. Your points come from the
